@@ -1,0 +1,45 @@
+---
+pagetitle: "G Soares Analytics · Estatística e Engenharia de Dados"
+page-layout: full
+---
+
+::: {.hero}
+# Respostas confiáveis a partir dos seus dados
+
+[Análises estatísticas para pesquisas acadêmicas e soluções de dados para pequenas empresas, com código reprodutível e documentação.]{.lead}
+
+::: {.cta-row}
+[Solicitar orçamento](contato.qmd){.btn .btn-primary .btn-lg}
+[Ver serviços](servicos.qmd){.btn .btn-outline-primary .btn-lg}
+:::
+:::
+
+## Para quem eu trabalho
+
+::: {.card-grid}
+::: {.service-card}
+### 🎓 Pesquisadores
+TCC, mestrado, doutorado e artigos: do cálculo amostral ao texto de métodos e resultados.
+
+[Ver serviços para pesquisa →](servicos.qmd#pesquisa)
+:::
+
+::: {.service-card}
+### 🏪 Pequenas e médias empresas
+Organize seus dados num banco confiável e acompanhe indicadores que ajudam a decidir.
+
+[Ver serviços para empresas →](servicos.qmd#empresas)
+:::
+:::
+
+## Como funciona
+
+::: {.steps}
+- **Você descreve o problema:** qual pergunta quer responder e quais dados tem.
+- **Eu envio um escopo:** entregáveis, prazo e preço fechado.
+- **Você recebe a entrega:** relatório, código e documentação, com uma reunião para tirar dúvidas.
+:::
+
+## Ferramentas
+
+R · Python · PostgreSQL · dbt · Quarto · Docker · Airflow · Power BI

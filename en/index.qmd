@@ -1,0 +1,36 @@
+---
+title: "G Soares Analytics"
+pagetitle: "G Soares Analytics · Statistics & Data Engineering"
+lang: en
+description: "Statistics and data engineering for researchers and small businesses."
+---
+
+::: {.hero}
+# Reliable answers from your data
+
+[Statistical analysis for academic research and data solutions for small businesses, delivered with reproducible code and documentation.]{.lead}
+:::
+
+## Research
+
+- Sample size planning and study design
+- Hypothesis testing, regression, ANOVA and mixed models
+- Psychometrics: reliability (alpha, omega), EFA and CFA
+- Reproducible reports in R and Quarto with publication-ready tables and figures
+
+## Small businesses
+
+- PostgreSQL + dbt data pipelines with data quality tests
+- KPIs and dashboards for sales, customers and operations
+- Customer segmentation, demand forecasting and A/B testing
+
+## How it works
+
+Fixed scope and fixed price, agreed before we start. You get the full code and documentation.
+
+::: {.cta-row}
+[Email me](mailto:gleidson.stats@gmail.com?subject=Project%20inquiry%20-%20G%20Soares%20Analytics){.btn .btn-primary .btn-lg}
+[LinkedIn](https://www.linkedin.com/in/gleidson-soares-stats/){.btn .btn-outline-primary .btn-lg}
+:::
+
+*Based in Brazil · working remotely with clients worldwide.*

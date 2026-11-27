@@ -1,0 +1,17 @@
+---
+title: "Sobre"
+description: "Gleidson Soares, estatístico e engenheiro de dados."
+---
+
+Sou **Gleidson Soares**, estatístico e engenheiro de dados, fundador da G Soares Analytics, em Maringá, PR.
+
+Atuo como Tech Lead de dados. No dia a dia estruturo times, pipelines ETL/ELT, modelagem dimensional e governança de dados. Na G Soares Analytics, levo esse mesmo rigor para pesquisadores e empresas que precisam de respostas confiáveis a partir dos próprios dados.
+
+## Como eu trabalho
+
+- **Rigor estatístico:** o método certo para a pergunta, com as suposições verificadas.
+- **Reprodutibilidade:** todo resultado vem com o código que o gera.
+- **Linguagem clara:** relatórios que quem não é estatístico consegue entender e usar.
+- **Escopo fechado:** você sabe o prazo e o preço antes de começar.
+
+[Vamos conversar](contato.qmd){.btn .btn-primary}

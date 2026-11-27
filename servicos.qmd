@@ -1,0 +1,62 @@
+---
+title: "Serviços"
+description: "Análise estatística para pesquisas e soluções de dados para pequenas empresas."
+---
+
+## Para pesquisadores {#pesquisa}
+
+::: {.card-grid}
+::: {.service-card}
+### Planejamento do estudo
+- Cálculo de tamanho amostral
+- Escolha do desenho e dos testes adequados
+- Plano de análise para o projeto ou comitê de ética
+:::
+
+::: {.service-card}
+### Análise de dados
+- Estatística descritiva e tabelas prontas para publicação
+- Testes de hipóteses, regressão e ANOVA
+- Modelos mistos e análise de sobrevivência
+:::
+
+::: {.service-card}
+### Questionários e escalas
+- Confiabilidade (alfa de Cronbach e ômega)
+- Análise fatorial exploratória e confirmatória
+- Validação e adaptação de instrumentos
+:::
+:::
+
+**Você recebe:** relatório em Quarto com tabelas, gráficos e texto de métodos e resultados, mais o código em R para reproduzir tudo.
+
+## Para pequenas e médias empresas {#empresas}
+
+::: {.card-grid}
+::: {.service-card}
+### Organização dos dados
+- Integração de planilhas, sistemas e APIs
+- Banco de dados PostgreSQL
+- Atualização automática
+:::
+
+::: {.service-card}
+### Pipelines confiáveis
+- Modelagem com dbt
+- Testes de qualidade de dados
+- Documentação das tabelas e métricas
+:::
+
+::: {.service-card}
+### Indicadores e decisões
+- Dashboards de vendas, clientes e operação
+- Segmentação de clientes (RFM)
+- Previsão de demanda e testes A/B
+:::
+:::
+
+**Você recebe:** a solução funcionando, o código, a documentação e uma passagem de conhecimento para a sua equipe.
+
+---
+
+Não encontrou o que precisa? [Descreva o seu problema](contato.qmd) e eu digo se consigo ajudar.

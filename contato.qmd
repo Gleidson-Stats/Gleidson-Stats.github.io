@@ -1,0 +1,22 @@
+---
+title: "Contato"
+description: "Solicite um orçamento para o seu projeto."
+---
+
+Conte em poucas linhas:
+
+1. **Qual pergunta você quer responder** (ou qual problema quer resolver)
+2. **Quais dados você tem**: formato, tamanho aproximado e de onde vêm
+3. **Qual é o seu prazo**
+
+Eu respondo com um escopo, um prazo e um preço fechado.
+
+::: {.cta-row}
+[Enviar e-mail](mailto:gleidson.stats@gmail.com?subject=Or%C3%A7amento%20-%20G%20Soares%20Analytics){.btn .btn-primary .btn-lg}
+[Falar pelo LinkedIn](https://www.linkedin.com/in/gleidson-soares-stats/){.btn .btn-outline-primary .btn-lg}
+:::
+
+<!--
+Formulário (opcional): crie um formulário gratuito no Tally ou Formspree e cole o
+código de incorporação aqui, dentro de um bloco ```{=html} ... ```.
+-->

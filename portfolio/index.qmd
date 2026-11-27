@@ -1,0 +1,44 @@
+---
+title: "Portfólio"
+description: "Projetos de estatística e engenharia de dados."
+---
+
+Cada projeto mostra o problema, o método, o resultado e o que ele significaria para um cliente.
+
+::: {.card-grid}
+::: {.service-card}
+### Classificação de variedades de feijão
+[Em breve]{.status}
+
+Análise discriminante linear no *Dry Bean Dataset* (13.611 grãos, 7 variedades): 89,4% de acurácia, Kappa 0,872 e AUC 0,992, comparada a uma árvore de decisão.
+
+*R · MASS · caret · pROC*
+:::
+
+::: {.service-card}
+### Sistema de gestão para clínica de podologia
+[Estudo de caso em breve]{.status}
+
+Cadastro de pacientes, anamnese, agenda e termos de consentimento, com API REST autenticada e backup automático.
+
+*FastAPI · PostgreSQL · Flutter · Docker*
+:::
+
+::: {.service-card}
+### Pipeline e análise de e-commerce
+[Em desenvolvimento]{.status}
+
+Pipeline de dados com Python, PostgreSQL e dbt, mais análise RFM, coortes de retenção e atrasos de entrega.
+
+*Python · PostgreSQL · dbt · R · Quarto*
+:::
+
+::: {.service-card}
+### Kit estatístico do pesquisador
+[Em desenvolvimento]{.status}
+
+Guia de escolha de testes e calculadora de tamanho amostral que roda no navegador.
+
+*R · Quarto · shinylive*
+:::
+:::

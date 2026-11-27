@@ -1,0 +1,46 @@
+project:
+  type: website
+  output-dir: _site
+
+lang: pt-BR
+
+website:
+  title: "G Soares Analytics"
+  description: "Estatística e engenharia de dados para pesquisadores e pequenas empresas."
+  site-url: "https://gleidson-stats.github.io"
+  repo-url: "https://github.com/Gleidson-Stats/Gleidson-Stats.github.io"
+  open-graph: true
+  twitter-card: true
+  page-navigation: false
+  navbar:
+    left:
+      - text: "Serviços"
+        href: servicos.qmd
+      - text: "Portfólio"
+        href: portfolio/index.qmd
+      - text: "Sobre"
+        href: sobre.qmd
+      - text: "Contato"
+        href: contato.qmd
+    right:
+      - text: "EN"
+        href: en/index.qmd
+        aria-label: "English version"
+      - icon: linkedin
+        href: "https://www.linkedin.com/in/gleidson-soares-stats/"
+        aria-label: LinkedIn
+      - icon: github
+        href: "https://github.com/Gleidson-Stats"
+        aria-label: GitHub
+  page-footer:
+    left: "© 2026 G Soares Analytics · Maringá, PR"
+    right: "Feito com [Quarto](https://quarto.org)"
+
+format:
+  html:
+    theme:
+      light: [flatly, assets/custom.scss]
+      dark: [darkly, assets/custom-dark.scss]
+    toc: false
+    smooth-scroll: true
+    link-external-newwindow: true
