@@ -8,11 +8,13 @@ Cada projeto mostra o problema, o método, o resultado e o que ele significaria 
 ::: {.card-grid}
 ::: {.service-card}
 ### Classificação de variedades de feijão
-[Em breve]{.status}
+[Publicado]{.status}
 
 Análise discriminante linear no *Dry Bean Dataset* (13.611 grãos, 7 variedades): 89,4% de acurácia, Kappa 0,872 e AUC 0,992, comparada a uma árvore de decisão.
 
-*R · MASS · caret · pROC*
+*R · MASS · caret · pROC · Quarto*
+
+[Ler relatório →](https://gleidson-stats.github.io/dry-bean-classification/) · [Código](https://github.com/Gleidson-Stats/dry-bean-classification)
 :::
 
 ::: {.service-card}
