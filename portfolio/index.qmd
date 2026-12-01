@@ -28,13 +28,13 @@ Cadastro de pacientes, anamnese, agenda e termos de consentimento, com API REST 
 
 ::: {.service-card}
 ### Pipeline e análise de e-commerce
-[Pipeline publicado · análise em desenvolvimento]{.status}
+[Publicado]{.status}
 
-Pipeline ELT com ~100 mil pedidos reais da Olist: ingestão em Python, PostgreSQL, 20 modelos dbt e 58 testes de qualidade, com CI. Base para RFM, retenção por coorte e análise de atrasos de entrega.
+~100 mil pedidos reais da Olist: pipeline em Python, PostgreSQL e dbt (58 testes de qualidade) e análise estatística em R. O atraso na entrega multiplica por até 40 a chance de avaliação negativa, e só 3% dos clientes voltam a comprar.
 
-*Python · PostgreSQL · dbt · GitHub Actions*
+*Python · PostgreSQL · dbt · R · Quarto*
 
-[Código →](https://github.com/Gleidson-Stats/olist-ecommerce-analytics) · [Documentação dos dados](https://gleidson-stats.github.io/olist-ecommerce-analytics/)
+[Ler relatório →](https://gleidson-stats.github.io/olist-ecommerce-analytics/) · [Código](https://github.com/Gleidson-Stats/olist-ecommerce-analytics) · [Documentação dos dados](https://gleidson-stats.github.io/olist-ecommerce-analytics/dbt/)
 :::
 
 ::: {.service-card}
