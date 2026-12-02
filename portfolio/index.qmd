@@ -39,10 +39,12 @@ Cadastro de pacientes, anamnese, agenda e termos de consentimento, com API REST 
 
 ::: {.service-card}
 ### Kit estatístico do pesquisador
-[Em desenvolvimento]{.status}
+[Publicado]{.status}
 
-Guia de escolha de testes e calculadora de tamanho amostral que roda no navegador.
+Ferramentas gratuitas para pesquisadores: calculadora de tamanho amostral (5 cenários, com texto para a seção de métodos e código em R) e guia interativo "Qual teste usar?". Cálculos conferidos automaticamente contra o R.
 
-*R · Quarto · shinylive*
+*JavaScript · Quarto · R*
+
+[Abrir o kit →](https://gleidson-stats.github.io/kit-estatistico-pesquisador/) · [Código](https://github.com/Gleidson-Stats/kit-estatistico-pesquisador)
 :::
 :::
