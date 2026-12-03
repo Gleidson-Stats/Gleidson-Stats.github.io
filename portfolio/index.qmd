@@ -47,4 +47,15 @@ Ferramentas gratuitas para pesquisadores: calculadora de tamanho amostral (5 cen
 
 [Abrir o kit →](https://gleidson-stats.github.io/kit-estatistico-pesquisador/) · [Código](https://github.com/Gleidson-Stats/kit-estatistico-pesquisador)
 :::
+
+::: {.service-card}
+### Validação de questionário
+[Publicado]{.status}
+
+Roteiro psicométrico completo em uma escala de 25 itens (2.436 respondentes): análise de itens, AFE, AFC, ESEM, alfa e ômega, validade discriminante e invariância entre sexos, com texto pronto para a seção de resultados.
+
+*R · lavaan · semTools · psych · Quarto*
+
+[Ler relatório →](https://gleidson-stats.github.io/validacao-questionario/) · [Código](https://github.com/Gleidson-Stats/validacao-questionario)
+:::
 :::
