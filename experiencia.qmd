@@ -1,0 +1,132 @@
+---
+title: "Experiência"
+description: "Tech Lead de dados em uma transportadora rodoviária: engenharia de dados, BI, governança e estatística aplicada à operação de frota."
+---
+
+Desde 2022 sou **Tech Lead de dados na HU - Transporte Rodoviário Ltda.**, transportadora rodoviária de cargas. Lidero tecnicamente a equipe de TI (BI, desenvolvimento, automação e suporte), com uma missão: transformar os dados da operação em informação confiável para a decisão. Na prática, isso significa integrar fontes, garantir qualidade e governança, documentar regras de negócio e automatizar o que hoje é manual ou sujeito a erro.
+
+É essa experiência que levo para os clientes da G Soares Analytics, sobretudo empresas de **transporte, logística e operações com frota**.
+
+::: {.callout-note appearance="simple"}
+Os casos abaixo estão descritos em termos gerais, com autorização da empresa. Não trazem dados, código, nomes de clientes nem números internos. Para ver como trabalho em detalhe, o [portfólio](portfolio/index.qmd) tem projetos abertos com código e dados públicos.
+:::
+
+## Engenharia de dados
+
+::: {.card-grid}
+::: {.service-card}
+### Data lake na nuvem
+**Problema:** dados espalhados entre ERP, sistemas de telemetria, planilhas e APIs, cada painel com a sua própria extração.
+
+**Solução:** implantação e sustentação de um data lake na AWS (S3, Redshift, Airflow e dbt), com controle de custo e, depois, migração para o Qlik Cloud.
+
+*AWS · Airflow · dbt · SQL* · 2023–2025
+:::
+
+::: {.service-card}
+### Ingestão de telemetria
+**Problema:** eventos de rastreamento chegando em grande volume e uma rotina de carga lenta no banco.
+
+**Solução:** fila de eventos, área de *staging* e otimização da rotina de carga em conjunto com o DBA.
+
+*Python · PostgreSQL* · 2026
+:::
+
+::: {.service-card}
+### Painéis de gestão
+**Problema:** a diretoria e as áreas precisavam de indicadores de frota, faturamento, pedágio, oficina, RH e operação em um só lugar.
+
+**Solução:** modelagem dimensional e painéis em Qlik, Power BI e KPI Software, como torre de controle (faturamento x km rodado), rateio de despesas e gestão de pedágio.
+
+*Qlik · Power BI · modelagem dimensional* · 2023–2026
+:::
+:::
+
+## Governança e qualidade de dados
+
+::: {.card-grid}
+::: {.service-card}
+### Catálogo de BI com linhagem
+**Problema:** ninguém sabia ao certo de onde vinha cada número dos painéis, nem o que quebrava quando uma tabela mudava.
+
+**Solução:** catálogo integrando as três ferramentas de BI, com inventário dos painéis e linhagem por coluna, atualizado automaticamente.
+
+*Python · dbt · GitHub Actions* · 2026
+:::
+
+::: {.service-card}
+### Dicionário de dados do ERP
+**Problema:** um ERP legado com centenas de tabelas e regras de negócio conhecidas só por algumas pessoas.
+
+**Solução:** dicionário de dados do ERP, aplicativo de qualidade de dados e inventário com correção das regras dos indicadores.
+
+*SQL · Python* · 2026
+:::
+:::
+
+## Estatística aplicada à frota
+
+::: {.card-grid}
+::: {.service-card}
+### Consumo de combustível fora do padrão
+**Problema:** identificar, entre todos os veículos da frota, quais merecem uma verificação de consumo.
+
+**Solução:** indicador que compara o consumo de cada veículo com o esperado e aponta os casos fora do padrão para revisão. O [projeto público de monitoramento de frota](https://gleidson-stats.github.io/monitoramento-combustivel-frota/) mostra a mesma ideia com dados abertos.
+
+*SQL · Qlik · estatística* · 2023–2026
+:::
+
+::: {.service-card}
+### Ranking de motoristas com telemetria
+**Problema:** avaliar a condução de forma objetiva e premiar quem dirige melhor.
+
+**Solução:** ranking com indicadores de telemetria (consumo, condução e segurança) e painel de infrações que reúne vários sistemas de rastreamento.
+
+*Qlik · telemetria* · 2023–2026
+:::
+
+::: {.service-card}
+### Acerto de motoristas auditado
+**Problema:** o acerto mensal dos motoristas envolve regras diferentes por tipo de operação e muita conferência manual.
+
+**Solução:** novo cálculo do acerto, validação mensal com auditoria pelos dados de telemetria e extrato em PDF.
+
+*Python · SQL · KPI Software* · 2025–2026
+:::
+:::
+
+## Automação
+
+::: {.card-grid}
+::: {.service-card}
+### Controles financeiros e de compras
+**Problema:** conferências manuais demoradas e erros que só apareciam depois do pagamento.
+
+**Solução:** automações que cruzam ordem de compra com entrega, fazem o balanço de estoque entre filiais e alertam sobre pagamentos em duplicidade.
+
+*Python* · 2026
+:::
+
+::: {.service-card}
+### Robôs e monitoramento
+**Problema:** extrações e backups dependiam de alguém lembrar de rodar.
+
+**Solução:** automações de extração, backup e monitoramento de processos, com um painel de indicadores dos próprios robôs.
+
+*Python · HTML/JS* · 2023–2026
+:::
+:::
+
+## Ferramentas
+
+- **Dados e engenharia:** SQL (PostgreSQL), Python, dbt, Airflow, AWS (S3, Redshift), Git e GitHub Actions, Docker (básico)
+- **Estatística:** R, Quarto, controle estatístico de processos, regressão, análise de sobrevivência
+- **BI:** Qlik Sense e Qlik Cloud, Power BI, KPI Software
+- **Gestão:** liderança técnica, priorização de demandas, documentação de regras de negócio, qualidade de dados e LGPD
+
+## Formação
+
+- **Bacharelado em Estatística**, Universidade Estadual de Maringá (UEM), em andamento, com conclusão prevista para 2027
+- Cursos: Formação Analista de Dados; Fundamentos de Big Data; Power BI para Business Intelligence e Data Science; Engenharia de Dados e Estatística; trilhas de Inteligência Artificial (Asimov Academy)
+
+[Ver o portfólio](portfolio/index.qmd){.btn .btn-outline-primary} [Vamos conversar](contato.qmd){.btn .btn-primary}

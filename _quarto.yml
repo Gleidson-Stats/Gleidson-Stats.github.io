@@ -18,6 +18,8 @@ website:
         href: servicos.qmd
       - text: "Portfólio"
         href: portfolio/index.qmd
+      - text: "Experiência"
+        href: experiencia.qmd
       - text: "Sobre"
         href: sobre.qmd
       - text: "Contato"
