@@ -1,11 +1,21 @@
 ---
 title: "Experiência"
-description: "Tech Lead de dados em uma transportadora rodoviária: engenharia de dados, BI, governança e estatística aplicada à operação de frota."
+description: "Tech Lead de dados na Hungaro Transportes: engenharia de dados, BI, governança e estatística aplicada à operação de frota."
 ---
 
-Desde 2022 sou **Tech Lead de dados na HU - Transporte Rodoviário Ltda.**, transportadora rodoviária de cargas. Lidero tecnicamente a equipe de TI (BI, desenvolvimento, automação e suporte), com uma missão: transformar os dados da operação em informação confiável para a decisão. Na prática, isso significa integrar fontes, garantir qualidade e governança, documentar regras de negócio e automatizar o que hoje é manual ou sujeito a erro.
+Trabalho na **Hungaro Transportes**, transportadora rodoviária de cargas, desde 2020. Entrei na operação e cheguei à liderança técnica de dados. Hoje, como **Tech Lead**, lidero a equipe de TI (BI, desenvolvimento, automação e suporte) com uma missão: transformar os dados da operação em informação confiável para a decisão. Na prática, isso significa integrar fontes, garantir qualidade e governança, documentar regras de negócio e automatizar o que hoje é manual ou sujeito a erro.
 
 É essa experiência que levo para os clientes da G Soares Analytics, sobretudo empresas de **transporte, logística e operações com frota**.
+
+## Trajetória
+
+| Período | Cargo | O que mudou |
+|---|---|---|
+| mai/2020 – mar/2022 | Operador de Sistema N1, gerenciamento de risco | Conheci a operação por dentro: frota, rastreamento e as rotinas que geram os dados |
+| mar/2022 – TECHLEAD_INICIO | Analista de Business Intelligence | Passei a construir os indicadores e painéis das áreas de negócio |
+| TECHLEAD_INICIO – hoje | Tech Lead de dados | Liderança técnica da equipe de TI, arquitetura de dados e governança |
+
+Começar pela operação faz diferença: sei como um dado de frota nasce, onde costuma errar e o que o gestor precisa decidir com ele.
 
 ::: {.callout-note appearance="simple"}
 Os casos abaixo estão descritos em termos gerais, com autorização da empresa. Não trazem dados, código, nomes de clientes nem números internos. Para ver como trabalho em detalhe, o [portfólio](portfolio/index.qmd) tem projetos abertos com código e dados públicos.
