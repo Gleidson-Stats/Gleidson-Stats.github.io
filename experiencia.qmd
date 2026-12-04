@@ -3,17 +3,18 @@ title: "Experiência"
 description: "Tech Lead de dados na Hungaro Transportes: engenharia de dados, BI, governança e estatística aplicada à operação de frota."
 ---
 
-Trabalho na **Hungaro Transportes**, transportadora rodoviária de cargas, desde 2020. Entrei na operação e cheguei à liderança técnica de dados. Hoje, como **Tech Lead**, lidero a equipe de TI (BI, desenvolvimento, automação e suporte) com uma missão: transformar os dados da operação em informação confiável para a decisão. Na prática, isso significa integrar fontes, garantir qualidade e governança, documentar regras de negócio e automatizar o que hoje é manual ou sujeito a erro.
+Trabalho na **Hungaro Transportes**, transportadora rodoviária de cargas, desde 2020. Entrei como operador de sistema, passei pelo gerenciamento de risco e pela torre de controle, fui para o BI e cheguei à liderança técnica. Hoje, como **Tech Lead**, lidero a equipe de TI (BI, desenvolvimento, automação e suporte) com uma missão: transformar os dados da operação em informação confiável para a decisão. Na prática, isso significa integrar fontes, garantir qualidade e governança, documentar regras de negócio e automatizar o que hoje é manual ou sujeito a erro.
 
 É essa experiência que levo para os clientes da G Soares Analytics, sobretudo empresas de **transporte, logística e operações com frota**.
 
 ## Trajetória
 
-| Período | Cargo | O que mudou |
-|---|---|---|
-| mai/2020 – mar/2022 | Operador de Sistema N1, gerenciamento de risco | Conheci a operação por dentro: frota, rastreamento e as rotinas que geram os dados |
-| mar/2022 – TECHLEAD_INICIO | Analista de Business Intelligence | Passei a construir os indicadores e painéis das áreas de negócio |
-| TECHLEAD_INICIO – hoje | Tech Lead de dados | Liderança técnica da equipe de TI, arquitetura de dados e governança |
+- **mai/2020 – abr/2021 · Operador de Sistema N1** (Gerenciamento de risco). Primeiro contato com os dados de rastreamento e as rotinas da operação.
+- **mai/2021 – jan/2022 · Operador de Sistema N1** (Torre de controle). Acompanhamento da operação da frota no dia a dia.
+- **fev/2022 – mai/2022 · Analista de BI N1** (TI). Primeiros indicadores e painéis para as áreas de negócio.
+- **jun/2022 – dez/2023 · Analista de BI N2** (TI). Data lake na AWS; painéis de frota, telemetria, consumo e pedágio.
+- **jan/2024 – dez/2025 · Analista de BI N3** (TI). Painéis de gestão, novo acerto de motoristas e migração para o Qlik Cloud.
+- **jan/2026 – hoje · Tech Lead** (TI). Liderança técnica da equipe de TI; governança, automações e indicador de consumo.
 
 Começar pela operação faz diferença: sei como um dado de frota nasce, onde costuma errar e o que o gestor precisa decidir com ele.
 
