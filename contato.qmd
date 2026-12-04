@@ -14,7 +14,10 @@ Eu respondo com um escopo, um prazo e um preço fechado.
 ::: {.cta-row}
 [Enviar e-mail](mailto:gleidson.stats@gmail.com?subject=Or%C3%A7amento%20-%20G%20Soares%20Analytics){.btn .btn-primary .btn-lg}
 [Falar pelo LinkedIn](https://www.linkedin.com/in/gleidson-soares-stats/){.btn .btn-outline-primary .btn-lg}
+[Contratar pelo Upwork](https://www.upwork.com/freelancers/~0198e48fb454a92654){.btn .btn-outline-primary .btn-lg}
 :::
+
+Prefere contratar com pagamento protegido? Pelo Upwork o valor fica retido pela plataforma e só é liberado quando você aprova a entrega.
 
 <!--
 Formulário (opcional): crie um formulário gratuito no Tally ou Formspree e cole o

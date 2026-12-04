@@ -31,6 +31,7 @@ Fixed scope and fixed price, agreed before we start. You get the full code and d
 ::: {.cta-row}
 [Email me](mailto:gleidson.stats@gmail.com?subject=Project%20inquiry%20-%20G%20Soares%20Analytics){.btn .btn-primary .btn-lg}
 [LinkedIn](https://www.linkedin.com/in/gleidson-soares-stats/){.btn .btn-outline-primary .btn-lg}
+[Hire me on Upwork](https://www.upwork.com/freelancers/~0198e48fb454a92654){.btn .btn-outline-primary .btn-lg}
 :::
 
 *Based in Brazil · working remotely with clients worldwide.*
