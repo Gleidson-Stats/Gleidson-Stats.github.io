@@ -58,4 +58,15 @@ Roteiro psicométrico completo em uma escala de 25 itens (2.436 respondentes): a
 
 [Ler relatório →](https://gleidson-stats.github.io/validacao-questionario/) · [Código](https://github.com/Gleidson-Stats/validacao-questionario)
 :::
+
+::: {.service-card}
+### Monitoramento do consumo de combustível de frota
+[Publicado]{.status}
+
+67 meses de dados públicos da frota do Senado: pipeline em Python que padroniza 4 formatos de arquivo, regras de consistência e cartas de controle (Shewhart, EWMA, CUSUM) comparadas por simulação. Mostra que a qualidade do registro decide o que dá para detectar e gera a lista de veículos para verificar.
+
+*Python · pytest · R · Quarto*
+
+[Ler relatório →](https://gleidson-stats.github.io/monitoramento-combustivel-frota/) · [Código](https://github.com/Gleidson-Stats/monitoramento-combustivel-frota)
+:::
 :::
