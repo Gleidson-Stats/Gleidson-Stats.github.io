@@ -140,4 +140,4 @@ Os casos abaixo estão descritos em termos gerais, com autorização da empresa.
 - **Bacharelado em Estatística**, Universidade Estadual de Maringá (UEM), em andamento, com conclusão prevista para 2027
 - Cursos: Formação Analista de Dados; Fundamentos de Big Data; Power BI para Business Intelligence e Data Science; Engenharia de Dados e Estatística; trilhas de Inteligência Artificial (Asimov Academy)
 
-[Ver o portfólio](portfolio/index.qmd){.btn .btn-outline-primary} [Vamos conversar](contato.qmd){.btn .btn-primary}
+[Ver o portfólio](portfolio/index.qmd){.btn .btn-outline-primary} [Vamos conversar](contato.qmd){.btn .btn-primary} [English version](en/experience.qmd){.btn .btn-outline-secondary}

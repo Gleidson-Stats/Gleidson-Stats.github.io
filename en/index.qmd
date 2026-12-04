@@ -24,6 +24,10 @@ description: "Statistics and data engineering for researchers and small business
 - KPIs and dashboards for sales, customers and operations
 - Customer segmentation, demand forecasting and A/B testing
 
+## Experience
+
+Tech Lead at Hungaro Transportes, a Brazilian road freight carrier, and a Statistics undergraduate (UEM, 2027). Data engineering, BI, data governance and statistics applied to fleet operations. [See my experience →](experience.qmd)
+
 ## How it works
 
 Fixed scope and fixed price, agreed before we start. You get the full code and documentation.

@@ -1,0 +1,149 @@
+---
+title: "Experience"
+pagetitle: "Experience · G Soares Analytics"
+lang: en
+description: "Tech Lead at Hungaro Transportes, a Brazilian road freight carrier: data engineering, BI, data governance and statistics applied to fleet operations."
+---
+
+I have worked at **Hungaro Transportes**, a Brazilian road freight carrier, since 2020. I started as a systems operator in risk management and the control tower, moved into business intelligence, and now lead the IT team as **Tech Lead** (BI, development, automation and support). The mission is to turn operational data into information people can trust when they make decisions. In practice, that means integrating sources, ensuring data quality and governance, documenting business rules, and automating work that is manual or error-prone.
+
+This is the experience I bring to G Soares Analytics clients, especially companies in **transportation, logistics and fleet operations**.
+
+## Career path
+
+- **May 2020 – Apr 2021 · Systems Operator** (Risk management). First contact with tracking data and the routines of the operation.
+- **May 2021 – Jan 2022 · Systems Operator** (Control tower). Day-to-day monitoring of the fleet operation.
+- **Feb 2022 – May 2022 · BI Analyst I** (IT). First KPIs and dashboards for the business areas.
+- **Jun 2022 – Dec 2023 · BI Analyst II** (IT). AWS data lake; dashboards for fleet, telematics, fuel use and tolls.
+- **Jan 2024 – Dec 2025 · BI Analyst III** (IT). Management dashboards, a new driver settlement process and the migration to Qlik Cloud.
+- **Jan 2026 – present · Tech Lead** (IT). Technical lead of the IT team; data governance, automation and a fuel-consumption indicator.
+
+Starting in operations makes a difference: I know how fleet data is created, where it tends to go wrong, and what a manager needs to decide with it.
+
+::: {.callout-note appearance="simple"}
+The cases below are described in general terms, with the company's permission. They contain no company data, code, client names or internal figures. To see how I work in detail, my [portfolio](../portfolio/index.qmd) has open projects with code and public data (reports in Portuguese, code in English).
+:::
+
+## Data engineering
+
+::: {.card-grid}
+::: {.service-card}
+### Cloud data lake
+**Problem:** data scattered across the ERP, telematics systems, spreadsheets and APIs, with each dashboard running its own extraction.
+
+**Solution:** set up and ran a data lake on AWS (S3, Redshift, Airflow and dbt), with cost control, and later migrated it to Qlik Cloud.
+
+*AWS · Airflow · dbt · SQL* · 2023–2025
+:::
+
+::: {.service-card}
+### Telematics ingestion
+**Problem:** high-volume tracking events and a slow database load routine.
+
+**Solution:** an event queue, a staging area and an optimized load routine, built together with the DBA.
+
+*Python · PostgreSQL* · 2026
+:::
+
+::: {.service-card}
+### Management dashboards
+**Problem:** the board and business areas needed fleet, revenue, toll, workshop, HR and operations KPIs in one place.
+
+**Solution:** dimensional models and dashboards in Qlik, Power BI and KPI Software, such as a control tower (revenue vs. km driven), cost allocation and toll management.
+
+*Qlik · Power BI · dimensional modeling* · 2023–2026
+:::
+:::
+
+## Data governance and quality
+
+::: {.card-grid}
+::: {.service-card}
+### BI catalog with lineage
+**Problem:** nobody knew for sure where each dashboard number came from, or what would break when a table changed.
+
+**Solution:** a catalog covering the three BI tools, with a dashboard inventory and column-level lineage, updated automatically.
+
+*Python · dbt · GitHub Actions* · 2026
+:::
+
+::: {.service-card}
+### ERP data dictionary
+**Problem:** a legacy ERP with hundreds of tables and business rules known only to a few people.
+
+**Solution:** an ERP data dictionary, a data-quality app and an inventory of KPI rules, with corrections.
+
+*SQL · Python* · 2026
+:::
+:::
+
+## Statistics applied to fleet operations
+
+::: {.card-grid}
+::: {.service-card}
+### Unusual fuel consumption
+**Problem:** find which vehicles in the fleet need a fuel-consumption check.
+
+**Solution:** an indicator that compares each vehicle's consumption with what is expected and flags unusual cases for review. My [public fleet monitoring project](https://gleidson-stats.github.io/monitoramento-combustivel-frota/) shows the same idea with open data.
+
+*SQL · Qlik · statistics* · 2023–2026
+:::
+
+::: {.service-card}
+### Driver ranking with telematics
+**Problem:** assess driving objectively and reward the best drivers.
+
+**Solution:** a ranking built on telematics indicators (fuel use, driving behavior and safety), plus an infractions dashboard that combines several tracking systems.
+
+*Qlik · telematics* · 2023–2026
+:::
+
+::: {.service-card}
+### Audited driver settlement
+**Problem:** the monthly driver settlement follows different rules for each type of operation and required a lot of manual checking.
+
+**Solution:** a new settlement calculation, monthly validation audited against telematics data, and a PDF statement for each driver.
+
+*Python · SQL · KPI Software* · 2025–2026
+:::
+:::
+
+## Automation
+
+::: {.card-grid}
+::: {.service-card}
+### Finance and purchasing controls
+**Problem:** slow manual checks and errors that only surfaced after payment.
+
+**Solution:** automations that match purchase orders with deliveries, reconcile stock between branches and flag duplicate payments.
+
+*Python* · 2026
+:::
+
+::: {.service-card}
+### Bots and monitoring
+**Problem:** extractions and backups depended on someone remembering to run them.
+
+**Solution:** automated extraction, backup and process monitoring, with a dashboard tracking the bots themselves.
+
+*Python · HTML/JS* · 2023–2026
+:::
+:::
+
+## Tools
+
+- **Data engineering:** SQL (PostgreSQL), Python, dbt, Airflow, AWS (S3, Redshift), Git and GitHub Actions, Docker (basic)
+- **Statistics:** R, Quarto, statistical process control, regression, survival analysis
+- **BI:** Qlik Sense and Qlik Cloud, Power BI, KPI Software
+- **Management:** technical leadership, demand prioritization, business-rule documentation, data quality and LGPD (Brazil's data protection law)
+
+## Education
+
+- **Bachelor's degree in Statistics**, State University of Maringá (UEM), Brazil, in progress, expected 2027
+- Courses: Data Analyst program; Big Data Fundamentals; Power BI for Business Intelligence and Data Science; Data Engineering and Statistics; Artificial Intelligence learning tracks (Asimov Academy)
+
+::: {.cta-row}
+[Email me](mailto:gleidson.stats@gmail.com?subject=Project%20inquiry%20-%20G%20Soares%20Analytics){.btn .btn-primary}
+[Hire me on Upwork](https://www.upwork.com/freelancers/~0198e48fb454a92654){.btn .btn-outline-primary}
+[Back to the English page](index.qmd){.btn .btn-outline-primary}
+:::
